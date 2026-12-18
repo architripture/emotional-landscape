@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Эмоциональный ландшафт года · Воркшоп Маши Хёрд в записи</title>
+<meta name="description" content="Составь карту своего года и наметь, как сделать обычные дни приятнее. Запись, презентация и рабочая тетрадь без ограничения по времени.">
+<meta property="og:title" content="Эмоциональный ландшафт года · Маша Хёрд">
+<meta property="og:description" content="Воркшоп уже доступен в записи. Карта прожитого года и эскиз следующего.">
+<meta property="og:image" content="https://architripture.github.io/emotional-landscape/img/og.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--paper:#fffbf1;--ink:#1e3455;--brick:#943122;--teal:#174f4e;--sun:#ffe177;--line:rgba(30,52,85,.24);--serif:Georgia,'Times New Roman',serif;--gap:clamp(44px,6vw,96px);--side:clamp(21px,6vw,84px)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:18px/1.5 'Helvetica Neue',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{font:400 clamp(36px,4vw,58px)/1.06 var(--serif);letter-spacing:-.034em;text-wrap:balance}h1{font-size:clamp(37px,4.3vw,68px);line-height:1.03}h3{font-size:clamp(25px,2.25vw,32px)}
+p{text-wrap:pretty}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{text-decoration-thickness:2px}a:focus-visible,summary:focus-visible{outline:3px solid #cc6b1b;outline-offset:5px}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1380px;margin:auto;padding-inline:var(--side)}
+nav,footer .wrap,.links{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 27px}
+nav{padding-block:23px;border-bottom:1px solid var(--line);font-size:16px}
+.brand{font:italic 29px/1 var(--serif);letter-spacing:-.045em}
+.top{display:grid;grid-template-columns:1.13fr 1fr;gap:6%;align-items:center;padding-block:clamp(36px,4vw,65px) var(--gap)}
+.top img{width:100%;height:clamp(590px,49vw,726px);object-fit:cover;object-position:center 20%;border-radius:50% 50% 8px 8px / 36% 36% 8px 8px}
+.kicker{font-size:13px;line-height:1.45;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brick);margin:0 0 17px}
+mark{background:linear-gradient(transparent 73%,var(--sun) 73% 93%,transparent 93%);color:inherit}
+.top p:not(.kicker){max-width:480px;margin:24px 0;font-size:clamp(18px,1.48vw,22px)}
+.buy{display:flex;justify-content:center;align-items:center;gap:12px;padding:17px 24px;background:var(--teal);color:white;font-size:18px;line-height:1.3;font-weight:700;text-align:center;text-decoration:none;border-radius:9px;width:fit-content;min-height:56px}
+.buy::after{content:'→';font-size:20px;line-height:1;font-weight:400}.buy:hover{background:#0b3635}
+.alt{display:inline-block;margin-top:19px;font-size:17px}
+section:not(.top){padding-block:var(--gap)}
+.split{display:grid;grid-template-columns: .9fr 1.1fr;gap:8%;align-items:start}
+.sea{background:var(--teal);color:var(--paper)}.sea .kicker{color:var(--sun)}.sea h2{font-style:italic}
+p+p,h2+p,h3+p{margin-top:16px}details{border-top:1px solid currentColor}details:last-child{border-bottom:1px solid currentColor}
+summary{display:flex;gap:16px;justify-content:space-between;align-items:center;cursor:pointer;list-style:none;font:400 clamp(22px,2.2vw,29px)/1.14 var(--serif);letter-spacing:-.015em;padding:19px 0}
+summary::-webkit-details-marker{display:none}summary:after{content:'+';color:var(--sun);font:400 25px/1 Arial,sans-serif}details[open] summary:after{content:'−'}details[open] summary{color:var(--sun)}
+details p{padding:0 12px 24px 0}.takeaway{font:italic 24px/1.25 var(--serif);color:var(--sun);margin-top:23px}
+.list{list-style:none;margin:0;padding:0;counter-reset:step}.list li{counter-increment:step;position:relative;padding:0 0 25px 46px}.list li:last-child{padding-bottom:0}.list li:before{content:"0"counter(step);position:absolute;left:0;font:italic 24px var(--serif);color:var(--brick)}
+.list p{margin-top:9px}.offer{background:#f5e8d5}
+.offer .split{grid-template-columns:1fr 1fr;gap:10%;position:relative}
+.offer .split:after{content:"";width:1px;height:100%;background:var(--line);position:absolute;left:50%}
+.offer h2{font-size:clamp(35px,3.1vw,45px)}.offer .buy,.personal .buy{margin-top:23px}
+.book{float:right;width:clamp(90px,8vw,126px);margin:0 7px 16px 22px;transform:rotate(4deg)}
+.small{font-size:15px;line-height:1.45;margin-top:13px}
+.ghost{background:transparent;color:var(--teal);border:1px solid}.ghost:hover{background:#fffbf1}
+.personal{display:grid;grid-template-columns: .8fr 1.3fr;gap:8%;align-items:center}
+.personal img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 24%;border-radius:7px}
+.personal h2{margin-bottom:22px}.personal p{max-width:600px}footer{background:var(--ink);color:var(--paper);padding:35px 0;font-size:16px}
+@media(max-width:920px){
+body{font-size:17px}.top{gap:5%;grid-template-columns:1.18fr 1fr}.top img{height:500px}.buy{padding:16px 17px;font-size:17px}.kicker{font-size:12px;letter-spacing:.1em}.personal{grid-template-columns:.7fr 1.3fr;gap:5%}.personal img{aspect-ratio:2/3}
+}
+@media(max-width:740px){
+:root{--side:clamp(20px,5.6vw,36px)}body{font-size:17px;line-height:1.46}nav{padding:17px 0;border:0;font-size:14px}.brand{font-size:23px}.links{gap:12px}
+.top,.split,.offer .split,.personal{display:flex;flex-direction:column;gap:26px}
+.top{padding-top:0;align-items:stretch}
+.top img{order:-1;height:clamp(136px,38vw,225px);object-position:50% 4%;border-radius:4px}
+.kicker{font-size:11px;margin-bottom:12px;letter-spacing:.1em}h1{font-size:clamp(31px,8.5vw,46px);line-height:1.06}h2{font-size:clamp(34px,8vw,44px)}.top p:not(.kicker){margin:17px 0 20px;font-size:17px}
+.buy{width:100%}.alt{display:block;text-align:center;margin-top:16px;font-size:16px}.offer .split:after{display:none}
+.offer .split article+article{padding-top:26px;border-top:1px solid var(--line)}.list li{padding-left:38px}
+.personal img{height:clamp(205px,62vw,330px);aspect-ratio:auto;object-position:50% 29%}
+footer .wrap,footer .links{flex-direction:column;align-items:flex-start;gap:18px}.takeaway{font-size:22px}
+}
+@media(max-width:380px){nav .links a:first-child{display:none}.top{gap:20px}.buy{font-size:16px}.kicker{font-size:10.5px;letter-spacing:.08em}}
+@media(max-height:690px) and (max-width:740px){.top img{height:106px}.top{gap:18px}.top p:not(.kicker){margin:14px 0 16px}.top{padding-bottom:32px}}
+@media(max-width:345px){.top img{height:86px}.top p:not(.kicker){font-size:16px}.top .kicker{font-size:9.5px;letter-spacing:.06em}.top{gap:14px}h1{font-size:28px}.brand{font-size:22px}.book{width:73px;margin-left:12px}.offer h2{font-size:31px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav aria-label="Об авторе и воркшопе">
+<span class="brand">Маша Хёрд</span>
+<div class="links"><a href="#recording">Что внутри</a><a href="#lichno">Личная сессия</a></div>
+</nav>
+</header>
+<main>
+<section class="wrap top">
+<div>
+<p class="kicker">Стратегическая радость · воркшоп в записи</p>
+<h1>Спроектируй <mark>жизнь,</mark> от&nbsp;которой не&nbsp;нужно постоянно восстанавливаться</h1>
+<p>На воркшопе «Эмоциональный ландшафт года» ты соберёшь карту своего 2026-го и увидишь, что из самых счастливых дней можно перенести в обычный вторник.</p>
+<a class="buy" href="https://app.lava.top/products/814fae2c-f289-4ae7-a3b3-30d967bc2755/363e318d-2d6b-478d-ba59-648bef7e96f8?currency=RUB&amp;language=ru">Купить запись · 4&nbsp;300&nbsp;₽</a>
+<div class="small">Запись и тетрадь в Telegram. Доступ сразу после оплаты, без ограничения по времени.</div>
+<a class="alt" href="#lichno">Хочу разобрать свою ситуацию с Машей ↓</a>
+</div>
+<img src="img/hero-map.jpg" alt="Карта эмоционального ландшафта с рекой, перевалом и тропой к солнцу" width="900" height="1200" fetchpriority="high">
+</section>
+<section class="sea" id="foto">
+<div class="wrap split">
+<div>
+<p class="kicker">Одна фотография из твоего года</p>
+<h2>А вдруг дело было не&nbsp;только в&nbsp;море?</h2>
+<p>Допустим, ты листаешь фотографии. Вот вы с подругой у моря. Смотришь и думаешь, как же хочется туда ещё раз.</p>
+<p>Задержись на минутку на этом фото. Что именно хочется повторить? Выбери, что тебе ближе.</p>
+</div>
+<div>
+<details name="moment"><summary>Сидеть у воды</summary><p>В тот день ты долго смотрела, как волны накатывают на берег. Вспомни, где рядом с домом можно посидеть у воды. А когда ты там была в последний раз?</p></details>
+<details name="moment"><summary>Быть пассажиркой</summary><p>Подруга выбрала маршрут, вела машину и знала, где вы пообедаете. А ты просто смотрела в окно. Может, в следующий раз попросить её выбрать кафе и забронировать столик, а самой просто прийти?</p></details>
+<details name="moment"><summary>Наговориться с подругой</summary><p>Вы успели договорить каждую мысль до конца. Может, хочется чаще видеться вдвоём? Тогда можно начать с долгого завтрака в ближайшую субботу.</p></details>
+<p class="takeaway">Фото одно. А планы на январь могут получиться совсем разные.</p>
+</div>
+</div>
+</section>
+<section id="recording">
+<div class="wrap split">
+<div>
+<p class="kicker">Как устроен воркшоп</p>
+<h2>Карта твоего года и эскиз следующего</h2>
+<p>Я задаю вопросы, а ты отмечаешь в тетради, как тебе жилось в этом году. Ставь видео на паузу, рисуй или отвечай парой слов.</p>
+<p>Если на целый год сейчас нет сил, возьми один месяц.</p>
+<p><a href="#uchastie">Что входит в стоимость?</a></p>
+</div>
+<ol class="list">
+<li><h3>Что со мной происходило?</h3><p>Выбери несколько эпизодов. На карте ты отметишь события, эмоции, уровень сил, обстоятельства, свои роли, источники энергии и поддержку. Где сил прибавлялось? Что тогда было иначе?</p></li>
+<li><h3>Чему хочется дать место?</h3><p>Составишь смету. Например, сколько времени и денег нужно на субботний завтрак с подругой? Чья помощь пригодится? О чём стоит договориться заранее?</p></li>
+<li><h3>А если неделя будет сложной?</h3><p>Придумаешь два варианта одного плана. Какой подойдёт, когда сил много? А когда их мало? Например, можно позавтракать вместе или созвониться на десять минут по пути домой. Выберешь первый шаг на ближайшую неделю.</p></li>
+</ol>
+</div>
+</section>
+<section id="uchastie" class="offer">
+<div class="wrap split">
+<article>
+<p class="kicker">Самостоятельно</p>
+<h2>Воркшоп в записи</h2>
+<p>Сразу после оплаты ты получишь ссылку на закрытый Telegram-канал. Там тебя ждут видео, презентация, тетрадь для печати и практики «13 дней внимания к себе».</p>
+<p>Доступ без ограничения по времени. Можно возвращаться хоть каждый месяц.</p>
+<a class="buy" href="https://app.lava.top/products/814fae2c-f289-4ae7-a3b3-30d967bc2755/363e318d-2d6b-478d-ba59-648bef7e96f8?currency=RUB&amp;language=ru">Купить запись · 4&nbsp;300&nbsp;₽</a>
+<p class="small">53&nbsp;$ &nbsp;·&nbsp; 48&nbsp;€</p>
+</article>
+<article>
+<p class="kicker">С печатной книгой</p>
+<img class="book" src="img/book.png" alt="Обложка книги Маши Хёрд «Архитектор эмоций»" width="443" height="700" loading="lazy">
+<h2>Книга и запись</h2>
+<p>Все материалы воркшопа и моя книга «Архитектор эмоций». В каждой главе — история из моей жизни, одна эмоция и вопросы к себе.</p>
+<p>После оплаты <a href="https://t.me/mari_zaychik">напиши мне в Telegram</a>, чтобы обсудить адрес и условия доставки.</p>
+<a class="buy ghost" href="https://app.lava.top/products/814fae2c-f289-4ae7-a3b3-30d967bc2755/014148ec-d5f2-4c44-baea-47c4a73690bb?currency=RUB&amp;language=ru">Книга и запись · 5&nbsp;500&nbsp;₽</a>
+<p class="small">67&nbsp;$ &nbsp;·&nbsp; 62&nbsp;€</p>
+</article>
+</div>
+<div class="wrap"><p class="small" style="margin-top:25px">Уже купила книгу лично у меня? Запись входит в стоимость. <a href="https://t.me/mari_zaychik">Напиши мне за доступом.</a></p></div>
+</section>
+<section class="wrap personal" id="lichno">
+<img src="img/masha.jpg" alt="Маша Хёрд" loading="lazy" width="733" height="1100">
+<div>
+<p class="kicker">Стратегическая сессия · 90 минут один на один</p>
+<h2>Хочешь, посмотрим на твою неделю вместе?</h2>
+<p>Я Маша Хёрд, архитектор по первому образованию, коуч по эмоциональному интеллекту и женскому здоровью.</p>
+<p>Когда я проектировала пространства, мне было важно узнать, как живут люди. С тобой я тоже начну с этого. Как проходит твой день? Чего хочется? Где тебе приходится быть героиней, хотя ты бы с удовольствием побыла пассажиркой?</p>
+<p>Мы выберем, что можно изменить сейчас с учётом твоих сил и обстоятельств. Я всё запишу, а после встречи пришлю тебе личную карту с выводами и планом, который можно распечатать. Подберу материалы под твой запрос.</p>
+<a class="buy" href="https://app.lava.top/products/6ac6b781-49a5-4112-b0dc-2aecdeaeb069">Записаться · 12&nbsp;500&nbsp;₽</a>
+<p class="small">150&nbsp;$ &nbsp;·&nbsp; 140&nbsp;€ &nbsp;·&nbsp; <a href="https://t.me/mari_zaychik">Обсудить удобное время с Машей</a></p>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap"><span class="brand">Маша Хёрд</span><div class="links"><a href="https://t.me/mari_zaychik">Telegram @mari_zaychik</a><a href="https://www.instagram.com/masha_herd/">Instagram @masha_herd</a><a href="https://architripture.github.io/architect-emotions-book/">Сайт книги</a></div></div>
+</footer>
+</body>
+</html>
